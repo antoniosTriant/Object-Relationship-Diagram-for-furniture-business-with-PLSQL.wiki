@@ -26,12 +26,12 @@ Additionaly, all design of cursors, triggers, procedures and functions are displ
 
 ***
 
-##TRIGGERS
+## TRIGGERS
 ***
 ![Trigger Design](https://github.com/antoniosTriant/Object-Relationship-Diagram-for-furniture-business-with-PLSQL/blob/master/triggers.png)
 
 ***
 
-##CURSORS
+## CURSORS
 ***
 ![Cursor design](https://github.com/antoniosTriant/Object-Relationship-Diagram-for-furniture-business-with-PLSQL/blob/master/cursors.png)
