@@ -14,20 +14,24 @@ Below, the complete ERD is displayed, the red entities marking the tables that w
 Additionaly, all design of cursors, triggers, procedures and functions are displayed below.
 
 ***
-FUNCTIONS
+## FUNCTIONS
+***
 ![Function Design](https://github.com/antoniosTriant/Object-Relationship-Diagram-for-furniture-business-with-PLSQL/blob/master/functions.png)
 
 ***
 
-PROCEDURES
+## PROCEDURES
+***
 ![Procedure Design](https://github.com/antoniosTriant/Object-Relationship-Diagram-for-furniture-business-with-PLSQL/blob/master/procedures.png)
 
 ***
 
-TRIGGERS
+##TRIGGERS
+***
 ![Trigger Design](https://github.com/antoniosTriant/Object-Relationship-Diagram-for-furniture-business-with-PLSQL/blob/master/triggers.png)
 
 ***
 
-CURSORS
+##CURSORS
+***
 ![Cursor design](https://github.com/antoniosTriant/Object-Relationship-Diagram-for-furniture-business-with-PLSQL/blob/master/cursors.png)
